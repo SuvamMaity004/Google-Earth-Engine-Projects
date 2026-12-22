@@ -16,5 +16,8 @@ This project uses Google Earth Engine (GEE) to perform satellite image analysis 
 ## Platform
 Google Earth Engine Code Editor
 
+## Output
+![Landsat 8 Kolkata Output](landsat_8_kolkata_output.png)
+
 ## Author
 Suvam Maity
