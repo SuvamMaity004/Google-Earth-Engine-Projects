@@ -19,8 +19,8 @@ This project explores clustering techniques using Landsat 8 satellite imagery in
 Google Earth Engine Code Editor
 
 ## Output
-![Clustering Landsat 8 Output1](Clustering_Landsat_8_Output1.png)
-![Clustering Landsat 8 Output2](Clustering_Landsat_8_Output2.png)
+![Clusterinng Landsat 8 Output1](Clusterinng_Landsat_8_Output1.png)
+![Clusterinng Landsat 8 Output2](Clusterinng_Landsat_8_Output2.png)
 
 ## Author
 Suvam Maity
